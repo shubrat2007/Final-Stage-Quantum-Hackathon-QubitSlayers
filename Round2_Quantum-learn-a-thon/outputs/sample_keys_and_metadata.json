@@ -1,0 +1,51 @@
+{
+  "timestamp_utc": "2026-12-15T06:40:11.720203+00:00",
+  "python_version": "3.14.3",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.2",
+  "matplotlib_version": "3.11.2",
+  "simulation_label": "Software Simulation — Idealized Single-Photon Model",
+  "trial_counts": {
+    "trials_per_setting": 50,
+    "sweep_qubits_per_trial": 1000,
+    "trace_qubits_per_sample": 20
+  },
+  "sample_keys": {
+    "ideal_baseline": {
+      "seed": 42,
+      "eve_prob": 0.0,
+      "noise_prob": 0.0,
+      "raw_key_binary": "10101101111100000010",
+      "raw_key_hex": "ADF02",
+      "sifted_key_binary": "0011000",
+      "sifted_key_hex": "18",
+      "raw_key_length": 20,
+      "sifted_key_length": 7,
+      "qber_percent": 0.0,
+      "security_verdict": "SECURE"
+    },
+    "active_eve": {
+      "seed": 42,
+      "eve_prob": 1.0,
+      "noise_prob": 0.0,
+      "raw_key_binary": "10101101111100000010",
+      "raw_key_hex": "ADF02",
+      "sifted_key_binary": "1001111100",
+      "sifted_key_hex": "27C",
+      "raw_key_length": 20,
+      "sifted_key_length": 10,
+      "qber_percent": 30.0,
+      "security_verdict": "ABORT"
+    }
+  },
+  "simplifying_assumptions": [
+    "Ideal single-photon source",
+    "No detector dark counts",
+    "No photon-number splitting attack",
+    "Lossless fiber",
+    "Authenticated classical channel",
+    "Perfect state preparation and measurement",
+    "No basis or detector efficiency mismatch",
+    "BB84 threshold decision uses only sifted-bit QBER"
+  ]
+}
